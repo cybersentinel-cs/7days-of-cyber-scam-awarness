@@ -77,3 +77,11 @@ Before launch, confirm:
 - [ ] Current official reporting/contact routes verified.
 - [ ] Quiz and measurement approach approved.
 - [ ] All links and visual assets reviewed.
+
+## 10. Burkina Faso reporting and escalation
+
+The repository includes a public reporting guide for Burkina Faso at [resources/BURKINA_FASO_REPORTING_GUIDE.md](../resources/BURKINA_FASO_REPORTING_GUIDE.md), a moderator playbook at [docs/INCIDENT_RESPONSE_FOR_PUBLIC.md](INCIDENT_RESPONSE_FOR_PUBLIC.md), and a source register at [docs/REFERENCES_AND_FACT_CHECKING.md](REFERENCES_AND_FACT_CHECKING.md). The guide distinguishes BCLCC reporting for suspected cybercrime from CIRT-BF / ANSSI-BF reporting for technical cybersecurity incidents. Editors must re-check official contacts and URLs immediately before publication.
+
+## 11. Assessment
+
+Use [the bilingual knowledge check](../resources/KNOWLEDGE_CHECK.md) before and after the campaign when feasible. Keep the questions and scoring consistent, report response counts, and interpret results as voluntary participant feedback rather than a representative population survey.
