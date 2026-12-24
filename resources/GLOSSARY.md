@@ -1,14 +1,20 @@
-# Mini-glossary / Mini-glossaire
+# Cybersecurity and Scam Awareness Glossary
 
-| English | Français | Simple explanation / Explication simple |
-|---|---|---|
-| Phishing | Hameçonnage | A deceptive message designed to steal information or money / Message trompeur visant à voler des informations ou de l'argent |
-| Social engineering | Ingénierie sociale | Manipulating people into taking an unsafe action / Manipulation d'une personne pour lui faire faire une action risquée |
-| Scam | Arnaque / escroquerie | A dishonest scheme to obtain money or information / Manœuvre frauduleuse pour obtenir de l'argent ou des informations |
-| OTP (one-time password) | Code à usage unique | A temporary authentication code; keep it secret / Code temporaire d'authentification à garder secret |
-| PIN | Code PIN / code secret | A personal code used to authorize access or transactions / Code personnel permettant un accès ou une opération |
-| MFA (multifactor authentication) | Authentification multifacteur | Using more than one factor to verify identity / Utilisation de plusieurs facteurs pour vérifier une identité |
-| Spoofing | Usurpation | Making a message, caller, or website appear to be someone else / Faire passer un message, un appel ou un site pour un autre |
-| Malware | Logiciel malveillant | Software designed to harm, spy on, or compromise a device / Logiciel conçu pour nuire, espionner ou compromettre un appareil |
-| Chargeback | Rétrofacturation | A card-payment dispute process, where available / Procédure de contestation d'un paiement par carte, lorsqu'elle existe |
-| Verification | Vérification | Checking a claim through an independent trusted source / Contrôle d'une information auprès d'une source fiable et indépendante |
+| Term | Plain-language explanation |
+|---|---|
+| Phishing | A deceptive message or website designed to steal information, money, or access. |
+| Social engineering | Manipulating people into taking an unsafe action or revealing confidential information. |
+| Scam | A dishonest scheme intended to obtain money, information, or access. |
+| OTP (one-time password) | A temporary authentication code. Keep it secret and never share it with a caller or message sender. |
+| PIN (personal identification number) | A personal secret code used to access an account or authorise a transaction. |
+| MFA (multifactor authentication) | A security method that requires more than one factor to verify identity. |
+| Spoofing | Making a message, caller ID, email address, or website appear to belong to someone else. |
+| Malware | Software designed to damage, spy on, disrupt, or gain unauthorised access to a device or system. |
+| Chargeback | A card-payment dispute process, where supported by the card issuer and payment provider. |
+| Verification | Checking a claim through a trusted source found independently. |
+| Credential theft | The unauthorised collection of usernames, passwords, PINs, or other authentication data. |
+| Account takeover | An attacker gains control of another person's online account. |
+| SIM swap | A fraud in which an attacker unlawfully transfers a victim's phone number to another SIM or eSIM. |
+| URL (web address) | The address used to locate a page or resource on the internet. |
+| Multi-factor recovery code | A backup code used to regain access to an account; it must be protected like a password. |
+| Mobile money | A financial service that allows users to store, send, or receive money using a mobile device or associated account. |
