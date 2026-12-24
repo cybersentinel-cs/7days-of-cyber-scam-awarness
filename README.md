@@ -47,3 +47,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Please submit corrections, translations,
 
 **Project owner:** CyberSentinel  
 **Repository:** `cybersentinel-cs/7days-of-cyber-scam-awarness`
+
+## Burkina Faso reporting and moderator support
+
+- [Where to report cyber incidents in Burkina Faso](resources/BURKINA_FASO_REPORTING_GUIDE.md)
+- [Public incident response playbook](docs/INCIDENT_RESPONSE_FOR_PUBLIC.md)
+- [Source register and fact-checking controls](docs/REFERENCES_AND_FACT_CHECKING.md)
+- [Bilingual knowledge check](resources/KNOWLEDGE_CHECK.md)
+
+The reporting guide distinguishes suspected cybercrime reporting to the BCLCC from technical incident reporting to CIRT-BF / ANSSI-BF. Verify official contact details immediately before publication.
