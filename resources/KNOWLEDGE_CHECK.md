@@ -1,6 +1,9 @@
 # Campaign knowledge check / Quiz de sensibilisation
 
-Use before and after the seven-day campaign if a comparable learning assessment is desired. Do not collect names, phone numbers, account details, or other unnecessary personal information. Record aggregate scores only.
+Use the same questions, wording, language support, and scoring before and after the seven-day campaign. This makes results more comparable. Do not collect names, phone numbers, account details, or other unnecessary personal data. Record aggregate results only.
+
+**Instructions:** Choose one answer per question. Suggested time: 5–7 minutes.  
+**Consigne :** choisissez une seule réponse par question. Durée indicative : 5 à 7 minutes.
 
 ## Questions / Questions
 
@@ -47,7 +50,7 @@ B. Send identity documents / Envoyer ses documents
 C. Stop and verify the provider through an official channel / Arrêter et vérifier le prestataire par un canal officiel
 
 **7. Someone claims to have sent money by mistake and asks for your mobile-money OTP. You should:**  
-Une personne affirme avoir envoyé de l'argent par erreur et demande votre OTP mobile money. Il faut :
+Une personne affirme avoir envoyé de l'argent par erreur et demande votre OTP Mobile Money. Il faut :
 
 A. Share it / Le partager  
 B. Keep it secret and check with the provider / Le garder secret et vérifier auprès du fournisseur  
@@ -63,12 +66,45 @@ C. Dial a code they dictate / Composer le code qu'elle dicte
 6. C
 7. B
 
-## Simple scoring / Barème simple
+## Scoring / Barème
 
-- 0–2 correct: review the basic safety habits / revoir les réflexes de base.
-- 3–5 correct: good progress; revisit missed topics / bon progrès ; revoir les thèmes manqués.
-- 6–7 correct: strong understanding of the core messages / bonne maîtrise des messages essentiels.
+Award one point for each correct answer. Maximum: 7 points.
 
-## Optional anonymous feedback
+- **0–2:** Foundational safety habits need reinforcement / Les réflexes de base sont à renforcer.
+- **3–5:** Good progress; revisit missed topics / Bon progrès ; revoir les thèmes manqués.
+- **6–7:** Strong understanding of the campaign's core messages / Bonne maîtrise des messages essentiels.
 
-Ask participants which topic was most useful and what remains unclear. Do not ask them to describe an incident publicly or provide private account information.
+For a pre/post comparison, calculate:
+**Accuracy (%) = total correct answers ÷ (number of respondents × 7) × 100.**
+
+Compare percentages, not only raw scores, if the number of respondents differs. State the number of responses and any limitations. An anonymous, voluntary quiz is not a representative survey of the whole population.
+
+## Optional scenario discussion / Mise en situation facultative
+
+A person says they have shared an OTP with someone pretending to be a mobile-money agent. What are the first safe steps?
+
+Expected points:
+- Stop communicating with the suspected scammer.
+- Contact the provider immediately through a verified official channel.
+- Ask the provider how to secure or block the account.
+- Preserve transaction references and messages privately.
+- Report suspected cybercrime to the BCLCC through its official platform.
+- Do not post PINs, OTPs, account details, or identity documents in a public group.
+
+Une personne explique avoir communiqué un OTP à quelqu'un qui prétend être un agent Mobile Money. Quels sont les premiers réflexes ?
+
+Éléments attendus :
+- Cesser les échanges avec le contact suspect.
+- Contacter immédiatement le fournisseur par un canal officiel vérifié.
+- Demander comment sécuriser ou bloquer le compte.
+- Conserver les références et messages en privé.
+- Signaler les faits présumés à la BCLCC via sa plateforme officielle.
+- Ne jamais publier de PIN, OTP, coordonnées de compte ou pièce d'identité dans un groupe public.
+
+## Optional anonymous feedback / Retour anonyme facultatif
+
+- Which topic was most useful? / Quel thème vous a le plus aidé ?
+- What remains unclear? / Quel point reste difficile à comprendre ?
+- What should CyberSentinel explain next? / Quel sujet CyberSentinel devrait-il expliquer ensuite ?
+
+Do not ask respondents to describe a personal incident publicly or provide identifying information.
