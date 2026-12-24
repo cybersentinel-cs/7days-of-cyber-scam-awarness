@@ -1,74 +1,59 @@
-# J2 — Fake online shops
+# Day 2 — Fake Online Shops and Marketplace Scams
 
 ## Learning objective
-Check a seller, offer, and payment method before buying online.
+Assess a seller, product listing, and payment request before buying online.
 
-## En français
+## 1. Understand the scam
+A fraudulent online shop or marketplace seller aims to collect money or personal information without delivering the advertised product. Scammers may create fake websites or social accounts, copy a legitimate shop's identity, use stolen product photographs, or advertise unrealistic discounts.
 
-### Comprendre l'arnaque
-Une fausse boutique cherche à obtenir un paiement ou des données personnelles sans livrer le produit annoncé. Elle peut utiliser un site copié, un compte social récemment créé, de fausses promotions ou des photos volées.
+A professional-looking page, many followers, and positive comments are not proof that a seller is genuine.
 
-### Signes d'alerte
-- Prix beaucoup trop bas ou compte à rebours artificiel.
-- Vendeur introuvable en dehors de sa propre page.
-- Absence d'informations vérifiables sur l'entreprise, les retours ou les conditions de vente.
-- Pression pour payer immédiatement ou hors de la plateforme.
-- Paiement vers un compte personnel sans justificatif clair.
-- Avis répétitifs, récents, vagues ou impossibles à vérifier.
-- Photos de produits qui apparaissent sur de nombreux sites sans lien entre eux.
+## 2. Warning signs
+- A price far below the normal market price or an artificial countdown.
+- A seller with no verifiable history outside their own page.
+- Missing business identity, physical address, return policy, or terms of sale.
+- Pressure to pay immediately or move the transaction outside the marketplace.
+- A request for an advance payment to a personal account without a verifiable explanation.
+- Reviews that are repetitive, vague, very recent, or impossible to verify.
+- Product images reused by unrelated sellers.
+- Refusal to allow reasonable checks or a safe handover.
 
-### Exemple fictif
-Une page annonce un téléphone à un prix exceptionnel, exige un acompte par transfert immédiat et refuse toute vérification ou remise sécurisée. La promotion peut être un prétexte pour encaisser l'argent sans livrer.
+## 3. Fictional scenario
+A social-media page advertises a smartphone at an unusually low price. The seller demands an immediate deposit through a money transfer and says the offer will disappear in five minutes. The seller refuses to provide verifiable business details.
 
-### Avant de payer
-1. Recherchez le nom du vendeur avec des mots comme « avis », « plainte » ou « arnaque ».
-2. Vérifiez l'ancienneté et la cohérence de ses comptes, coordonnées et informations commerciales.
-3. Comparez les photos et le prix avec plusieurs vendeurs.
-4. Lisez les conditions de livraison, de retour et de remboursement.
-5. Préférez un moyen de paiement offrant une protection adaptée et évitez les transferts irréversibles à un inconnu.
-6. Conservez les échanges et reçus, sans publier vos informations privées.
+The low price and urgency are not proof of fraud by themselves, but together they are strong reasons to stop and verify.
 
-### Mini-défi
-Un vendeur refuse toute question et exige un transfert immédiat pour réserver une offre « valable cinq minutes ». Que faire ?
-**Réponse attendue :** ne pas payer sous pression ; vérifier le vendeur et choisir un canal d'achat plus sûr.
+## 4. Before paying
+1. Search the seller's exact name, phone number, and account name with terms such as “reviews”, “complaint”, or “scam”.
+2. Check the consistency and history of the seller's accounts and business details.
+3. Compare the product, photographs, and price across several independent sellers.
+4. Verify the business address and contact details independently where possible.
+5. Read delivery, return, warranty, and refund conditions before paying.
+6. Prefer a payment method with appropriate buyer protection. Avoid irreversible transfers to unverified sellers.
+7. Keep order confirmations, receipts, and messages. Do not publish personal or payment information.
 
-### Message WhatsApp prêt à adapter
-**JOUR 2/7 — ACHETER EN LIGNE SANS SE FAIRE PIÉGER 🛒**  
-Une réduction incroyable n'est pas une preuve de bonne affaire. Vérifiez le vendeur, les avis, les conditions de retour et le moyen de paiement. Méfiez-vous des acomptes urgents vers un compte personnel. En cas de doute, renoncez à l'achat.
+## 5. If you have already paid
+- Contact your bank, mobile-money provider, or payment service immediately and ask whether the transaction can be stopped or disputed.
+- Preserve the seller's profile URL, phone number, messages, receipts, and transaction reference.
+- Report the account to the marketplace or social platform.
+- Consider reporting the suspected fraud to the competent authorities in Burkina Faso.
 
-## In English
+## 6. Practical exercise
+**Task:** A seller offers a laptop at half the usual price, requests a deposit to a personal number, and refuses to provide a verifiable address. Write down three checks you would perform before making any payment.
 
-### Understand the scam
-A fake online shop tries to collect money or personal information without delivering the advertised product. It may use a copied website, a newly created social account, unrealistic discounts, or stolen product photos.
+**Expected answer:** independently verify the seller's identity and history; compare the offer with other sellers; verify the address and sales conditions; use a protected payment method or walk away if verification is impossible.
 
-### Warning signs
-- A price that is far below the normal market price or a fake countdown.
-- A seller with no verifiable presence outside their own page.
-- Missing business, return, or sales information.
-- Pressure to pay immediately or outside the platform.
-- Payment to a personal account with no clear protection.
-- Repetitive, vague, or unverifiable reviews.
-- Product photos appearing on unrelated websites.
+## 7. Knowledge check
+A seller says an offer is valid for only five minutes and demands an immediate transfer. What should you do?
 
-### Fictional example
-A page advertises a phone at an unbelievable price, demands an instant deposit, and refuses independent checks or a safer handover. The offer may be a way to collect money without shipping anything.
+**Correct answer:** Do not pay under pressure. Verify the seller independently and choose a safer purchasing channel. If the seller prevents verification, walk away.
 
-### Before paying
-1. Search the seller's name alongside terms such as “reviews,” “complaint,” or “scam.”
-2. Check the consistency of the seller's accounts, contact details, and business information.
-3. Compare the photos and price across multiple sellers.
-4. Read delivery, return, and refund terms.
-5. Prefer a payment method with suitable buyer protection; avoid irreversible transfers to strangers.
-6. Keep receipts and messages, but do not publish private information.
+## 8. WhatsApp-ready post
+**DAY 2/7 — SHOP ONLINE SAFELY 🛒**
 
-### Quick check
-A seller refuses questions and demands an instant transfer to reserve a “five-minute offer.” What should you do?
-**Expected answer:** Do not pay under pressure. Verify the seller and choose a safer purchasing channel.
+An unbelievable discount is not proof of a good deal. Check the seller, independent reviews, business details, return policy, and payment method. Be cautious about urgent deposits to personal accounts. If you cannot verify the offer, walk away.
 
-### WhatsApp post
-**DAY 2/7 — SHOP ONLINE SAFELY 🛒**  
-An unbelievable discount is not proof of a good deal. Check the seller, reviews, return policy, and payment method. Be cautious about urgent deposits to personal accounts. If you cannot verify the offer, walk away.
-
-## Sources for the editor
-- FTC, Online Shopping: https://consumer.ftc.gov/consumer-alerts
-- Cybermalveillance.gouv.fr: https://www.cybermalveillance.gouv.fr/
+## Editorial references
+- FTC Consumer Advice — online shopping and scam alerts: https://consumer.ftc.gov/consumer-alerts
+- Cybermalveillance.gouv.fr — consumer cybersecurity guidance: https://www.cybermalveillance.gouv.fr/
+- Burkina Faso BCLCC reporting platform: https://alerte.bclcc.gov.bf/
