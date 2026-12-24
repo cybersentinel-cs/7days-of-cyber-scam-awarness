@@ -1,0 +1,14 @@
+# Local drafts and temporary exports
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# Private or sensitive working files — never commit these
+.env
+.env.*
+!.env.example
+secrets/
+private-data/
+participant-data/
