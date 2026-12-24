@@ -1,32 +1,28 @@
-# Publishing workflow
+# Publishing Workflow
 
 ## Before the campaign
-
 1. Confirm the seven publication dates and local posting times.
-2. Assign coordinator, reviewer, publisher, and monitoring lead.
+2. Assign a coordinator, reviewer, publisher, and monitoring lead.
 3. Review each daily module and its references.
 4. Adapt wording to the audience while preserving the safety advice.
 5. Prepare accessible visual assets using approved CyberSentinel branding.
 6. Verify all external links and local reporting routes.
-7. Prepare the baseline quiz and aggregate tracking sheet.
+7. Prepare the baseline knowledge check and aggregate tracking sheet.
 
 ## Daily workflow
+1. The content editor prepares the day's post from the relevant file in campaign/.
+2. The reviewer checks factual accuracy, English, privacy, and clarity.
+3. The coordinator approves the final copy and visual.
+4. The publisher posts to the WhatsApp Channel.
+5. The monitoring lead records available aggregate reach and engagement metrics.
+6. The team records recurring questions and corrections without storing unnecessary personal data.
 
-1. Content editor prepares the day's post from `campaign/day-XX-*.md`.
-2. Reviewer checks factual accuracy, language, privacy, and clarity.
-3. Coordinator approves the final copy and visual.
-4. Publisher posts to the WhatsApp Channel.
-5. Monitoring lead records available aggregate reach and engagement metrics.
-6. Team records recurring questions and corrections without storing unnecessary personal data.
-
-## After day seven
-
+## After Day 7
 - Share the final knowledge check.
 - Compare baseline and final results where comparable data exists.
-- Summarize reach, engagement, learning, feedback, and limitations.
+- Summarise reach, engagement, learning, feedback, and limitations.
 - Record lessons and recommended improvements.
-- Publish a sanitized summary; do not expose participants' identities or incident details.
+- Publish a sanitised summary; do not expose participants' identities or incident details.
 
 ## Incident escalation
-
-The WhatsApp Channel is not an incident-response helpdesk. For a person who may be actively losing money or whose account is compromised, recommend immediate contact with the relevant provider using a verified official channel. Never request their PIN, OTP, password, or full account details.
+The WhatsApp Channel is not an incident-response helpdesk. If someone may be actively losing money or their account is compromised, recommend immediate contact with the relevant provider through a verified official channel. Never request their PIN, OTP, password, or full account details.
